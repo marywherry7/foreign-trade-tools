@@ -12,6 +12,7 @@
 - [临时邮箱](https://bccto.me/linshiyouxiang.net/)：用于接收短期邮件，保护个人隐私。
 - [邮件模板工具](https://goodemailcopy.com/)：提供各类邮件模板供参考。
 - [标题分析和生成工具](https://tweakyourbiz.com/title-)：帮助你创建吸引人的邮件标题。
+- [ReMynd](https://remyndai.com) - macOS 桌面应用，为你和你的 AI Agent 提供本地照相记忆。捕获当前窗口并在 Mac 本地进行语音转录，默认保存在你的电脑上。
 
 ## 2. 翻译工具
 
